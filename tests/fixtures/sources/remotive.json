@@ -1,0 +1,23 @@
+{
+  "jobs": [
+    {
+      "id": 101,
+      "title": "Senior Rust Backend Engineer",
+      "url": "https://remotive.com/remote-jobs/dev/senior-rust-backend-engineer-101",
+      "publication_date": "2026-12-27T10:00:00",
+      "candidate_required_location": "Worldwide",
+      "company_name": "Northwind",
+      "tags": ["rust", "sql", "docker"],
+      "description": "<p>ignored html</p>"
+    },
+    {
+      "id": 102,
+      "title": "Accounting Operations Lead",
+      "url": "https://remotive.com/remote-jobs/finance/ops-102",
+      "publication_date": "2026-12-27T10:00:00",
+      "candidate_required_location": "USA",
+      "company_name": "YNAB",
+      "tags": ["accounting"]
+    }
+  ]
+}

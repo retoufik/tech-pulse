@@ -1,0 +1,21 @@
+{
+  "data": [
+    {
+      "title": "Senior Elixir Developer",
+      "url": "https://www.arbeitnow.com/jobs/companies/acme/senior-elixir-developer-berlin-1",
+      "created_at": 1798200000,
+      "location": "Berlin",
+      "company_name": "Acme",
+      "tags": ["elixir", "phoenix"],
+      "description": "<p>huge ignored description with <script>alert(1)</script></p>"
+    },
+    {
+      "title": "Bakery Shift Lead",
+      "url": "https://www.arbeitnow.com/jobs/companies/bakery/lead-2",
+      "created_at": 1798200000,
+      "location": "Munich",
+      "company_name": "Bakery",
+      "tags": ["baking"]
+    }
+  ]
+}

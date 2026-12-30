@@ -1,0 +1,21 @@
+[
+  {"legal":"Remote OK is a job board"},
+  {
+    "id": "rk1",
+    "position": "Gleam & TypeScript Engineer",
+    "apply_url": "https://remoteok.com/remote-jobs/12345",
+    "date": "2026-12-26T00:00:00Z",
+    "location": "Berlin",
+    "company": "Bright Path",
+    "tags": ["gleam", "typescript"]
+  },
+  {
+    "id": "rk2",
+    "position": "Go Developer",
+    "apply_url": "javascript:alert(1)",
+    "date": "2026-12-26T00:00:00Z",
+    "location": "Worldwide",
+    "company": "Bad",
+    "tags": ["go"]
+  }
+]

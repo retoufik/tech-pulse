@@ -1,0 +1,220 @@
+.dashboard {
+  --text-faint: var(--secondary);
+  gap: 18px;
+}
+.overview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 8px 0 4px;
+}
+.eyebrow,
+.topics h2 {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.085em;
+  text-transform: uppercase;
+}
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--deep);
+}
+.eyebrow::before {
+  content: "";
+  width: 19px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--accent);
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  flex: 0 0 42%;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 14px;
+  padding: 15px 0;
+}
+.stats div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 5px;
+  text-align: center;
+  padding: 0 6px;
+}
+.stats div + div {
+  border-left: 1px solid var(--line);
+}
+.stats dt {
+  font-size: 12px;
+  color: var(--secondary);
+  text-wrap: balance;
+}
+.stats dd {
+  font-size: 28px;
+  letter-spacing: -0.045em;
+  font-weight: 710;
+  line-height: 1.1;
+}
+.topics {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--secondary);
+}
+.topics :global(.tag) {
+  border-radius: 20px;
+  background: var(--paper);
+  border-color: var(--line);
+}
+.sources {
+  display: flex;
+  gap: 26px;
+  border-bottom: 1px solid var(--line);
+}
+.sources button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 11px 2px;
+  margin-bottom: -1px;
+  border-bottom: 3px solid transparent;
+  color: var(--secondary);
+  font-size: 14px;
+  font-weight: 600;
+}
+.sources button span {
+  background: var(--cb-well);
+  padding: 2px 7px;
+  font-size: 11px;
+  border-radius: 7px;
+}
+.sources button[aria-pressed="true"] {
+  color: var(--ink);
+  border-color: var(--accent);
+}
+.sources button:hover,
+.sources button[aria-pressed="true"] svg {
+  color: var(--deep);
+}
+.sources button[aria-pressed="true"] span {
+  color: var(--deep);
+  background: var(--cb-primary-soft);
+}
+.feed {
+  align-items: stretch;
+  grid-template-columns: repeat(auto-fill, minmax(min(310px, 100%), 1fr));
+}
+.feed :global(.feed-card) {
+  padding: 17px 19px;
+  gap: 10px;
+  border-radius: 14px;
+  box-shadow: 0 2px 4px #20150f06;
+  overflow-wrap: anywhere;
+}
+.feed :global(.feed-card-title) {
+  font-size: 15px;
+  letter-spacing: -0.02em;
+}
+.feed :global(.feed-card-desc) {
+  font-size: 13px;
+}
+.feed :global(.feed-sub) {
+  font-size: 12px;
+}
+.feed :global(.feed-meta) {
+  margin-top: auto;
+  gap: 6px;
+}
+.feed :global(.metric) {
+  border: 0;
+  background: var(--cb-well);
+  font-weight: 550;
+}
+.feed :global(.lucide-star) {
+  color: #b8780c;
+  fill: #ffcc58;
+  width: 13px;
+  height: 13px;
+}
+.feed :global(.feed-card):is(:hover, :focus-within) {
+  background: var(--paper);
+  border-color: color-mix(in srgb, var(--accent) 52%, var(--line));
+}
+.feed :global(.feed-card):is(:hover, :focus-within) :global(.feed-card-title) {
+  color: var(--deep);
+}
+@media (max-width: 1000px) {
+  .overview {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+  .stats {
+    flex: auto;
+  }
+}
+@media (max-width: 650px) {
+  .dashboard {
+    gap: 12px;
+    width: 94%;
+    padding-top: 13px;
+  }
+  .overview {
+    gap: 14px;
+    padding: 0;
+  }
+  .overview h1 {
+    font-size: clamp(23px, 6.8vw, 28px);
+  }
+  .overview p {
+    font-size: 13px;
+  }
+  .stats {
+    padding: 11px 0;
+  }
+  .stats dt {
+    font-size: 11px;
+    line-height: 1.25;
+  }
+  .stats dd {
+    font-size: 23px;
+  }
+  .topics {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+  .topics h2 {
+    margin-bottom: 7px;
+  }
+  .topics :global(.tag-row) {
+    gap: 5px;
+    --badge-padding: 7px;
+  }
+  .sources {
+    gap: 0;
+  }
+  .sources button {
+    flex: 1;
+    font-size: 13px;
+    gap: 5px;
+    padding: 10px 0;
+  }
+  .feed {
+    gap: 10px;
+  }
+}
+@media (max-width: 360px) {
+  .sources button svg {
+    display: none;
+  }
+}

@@ -1,0 +1,73 @@
+.wrap {
+  position: relative;
+  width: 288px;
+  max-width: 100%;
+  z-index: 5;
+}
+.field {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--control-line);
+  background: var(--paper);
+  border-radius: 10px;
+  height: 39px;
+  box-shadow: var(--shadow-sm);
+}
+.field:focus-within {
+  outline: 2px solid var(--deep);
+  outline-offset: 2px;
+}
+.field input {
+  min-width: 0;
+  flex: 1;
+  font-size: 13px;
+  outline: none !important;
+}
+.field button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  color: var(--secondary);
+}
+.menu {
+  position: absolute;
+  top: calc(100% + 7px);
+  width: 100%;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 6px;
+  box-shadow: 0 10px 30px #10231e20;
+  font-size: 13px;
+}
+.menu li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  padding: 10px 8px;
+  border-radius: 7px;
+}
+.menu span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.menu small {
+  margin-left: auto;
+  white-space: nowrap;
+  color: var(--secondary);
+}
+.menu [aria-selected="true"] {
+  background: var(--soft);
+  color: var(--deep);
+}
+@media (max-width: 790px) {
+  .wrap {
+    width: 100%;
+  }
+  .field input {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,110 @@
+.cb {
+  --soft: var(--cb-bg);
+  --paper: var(--cb-float);
+  --line: var(--cb-line);
+  --ink: var(--cb-text);
+  --secondary: var(--cb-muted);
+  --accent: var(--cb-primary);
+  --deep: var(--cb-primary-ink);
+  --green: var(--cb-up);
+  --red: var(--cb-down);
+  --nav-link: var(--cb-muted);
+  --control-text: var(--cb-text);
+  --control-line: var(--cb-line-2);
+  --surface-2: var(--cb-surface-2);
+  --surface-3: var(--cb-well);
+  --hover: var(--cb-glass-2);
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  min-height: 100vh;
+}
+/* Match the pulse mark across both modes. */
+.cb {
+  --cb-primary: #FA5C20;
+  --cb-pill: var(--cb-primary);
+  --cb-on-pill: #20130e;
+  --cb-primary-ink: #ae3709;
+  --cb-primary-soft: #ffede6;
+  color-scheme: light;
+  color: var(--ink);
+  background: var(--soft);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  --cb-glass-2: #f7f5f3;
+  --cb-surface-2: #f8f7f6;
+  --cb-shadow-pop: 0 12px 36px #241c161f;
+  --cb-up: #087653;
+  --progress: #356bd5;
+  --score-fill: #7953c6;
+  --cb-bg: #f8f7f5;
+  --cb-float: white;
+  --cb-text: #25211f;
+  --cb-muted: #625b57;
+  --cb-line: #e8e3df;
+  --cb-line-2: #ddd6d1;
+  --cb-well: #f2efed;
+  --cb-down: #b5274a;
+}
+.cb[data-theme="dark"] {
+  color-scheme: dark;
+  --cb-glass-2: #383331;
+  --cb-surface-2: #302b29;
+  --cb-shadow-pop: 0 12px 36px #0006;
+  --cb-up: #60d6a4;
+  --progress: #7aaaff;
+  --score-fill: #b49bff;
+  --cb-primary-ink: #ff996e;
+  --cb-primary-soft: #48291e;
+  --cb-bg: #171412;
+  --cb-float: #24201e;
+  --cb-text: #faf6f3;
+  --cb-muted: #c3b9b3;
+  --cb-line: #3b3430;
+  --cb-line-2: #534841;
+  --cb-well: #39312d;
+  --cb-down: #ff8ca7;
+}
+.cb.corbel-frame {
+  padding: 0 0 36px;
+}
+.cb .corbel-frame-content {
+  width: 100%;
+}
+.cb .mast {
+  background: var(--paper);
+}
+.cb .workspace,
+.cb .navinner {
+  width: min(94%, 1240px);
+}
+.appearance-trigger {
+  padding: 6px;
+}
+#appearance {
+  margin: 0;
+  position: fixed;
+  inset: 58px max(3vw, calc(50vw - 620px)) auto auto;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: var(--cb-shadow-pop);
+}
+#appearance .corbel-frame-controls {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  align-items: center;
+  margin-top: 14px;
+}
+#appearance select {
+  height: 36px;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 0 8px;
+}

@@ -1,0 +1,55 @@
+/* Market overview */
+.corbel-pulse {display:grid;gap:14px}
+.corbel-pulse-kpis,.corbel-pulse-panel {background:var(--paper);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow-sm)}
+.corbel-pulse-kpis {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:hidden}
+.corbel-pulse-kpi {min-width:0;display:grid;gap:4px;padding:13px 17px;align-content:start}
+.corbel-pulse-kpi + article {border-left:1px solid var(--line)}
+.corbel-pulse-kpi h3 {display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--secondary);font-weight:600}
+.corbel-pulse-kpi svg {color:var(--deep)}
+.corbel-pulse-kpi strong {font-size:23px;line-height:1.15;letter-spacing:-.04em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.corbel-pulse-kpi small {font-size:11px;color:var(--secondary);overflow-wrap:anywhere}
+.corbel-pulse-grid {display:grid;grid-template-columns:minmax(0,1.75fr) minmax(335px,1fr);gap:14px;align-items:start}
+.corbel-pulse-panel {min-width:0;padding:16px 18px}
+.corbel-pulse-panel-head {display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.corbel-pulse-panel-head h3 {font-weight:670;font-size:17px;letter-spacing:-.03em}
+.corbel-pulse-panel-head p {color:var(--secondary);font-size:12px}
+.corbel-pulse-tabs {display:flex;gap:3px;padding:3px;border-radius:10px;background:var(--cb-well)}
+.corbel-pulse-tabs button {padding:6px 11px;border-radius:8px;color:var(--secondary);font-size:12px;font-weight:600}
+.corbel-pulse-tabs button[aria-pressed=true] {background:var(--paper);color:var(--ink);box-shadow:var(--shadow-sm)}
+.corbel-pulse-bar {display:grid;grid-template-columns:135px minmax(0,1fr) 64px 14px;align-items:center;gap:10px;width:100%;padding:6px 0;text-align:left;border-radius:6px}
+.corbel-pulse-bar:hover {background:var(--cb-well)}
+.corbel-pulse-bar-label {display:flex;min-width:0;gap:9px;align-items:center}
+.corbel-pulse-bar-label b,.corbel-pulse-value {font-size:12px;font-weight:600}
+.corbel-pulse-value {text-align:right}
+.corbel-pulse-bar-label b,.corbel-pulse-posts span {overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.corbel-pulse-track {height:7px;border-radius:6px;background:var(--cb-well)}
+.corbel-pulse-track i {display:block;height:100%;background:var(--progress);border-radius:inherit}
+.corbel-pulse-track i[data-metric="momentum"] {background:var(--green)}
+.corbel-pulse-track i[data-negative=true] {background:var(--red)}
+@media(prefers-reduced-motion:no-preference){
+  .corbel-pulse-track i {animation:grow-bar .35s both ease-out;transform-origin:left}
+}
+@keyframes grow-bar {from{transform:scaleX(0)}}
+.corbel-pulse-empty {display:flex;gap:8px;color:var(--secondary);padding:14px 0}
+.corbel-pulse-lead {background:var(--accent);color:#20130e;border-color:transparent;padding:18px 20px}
+.corbel-pulse-lead p {font-size:13px;line-height:1.5;color:#30170c}
+.corbel-pulse-lead button {display:inline-flex;align-items:center;gap:8px;margin:12px 0 16px;background:#20130e;color:#fff;border-radius:8px;padding:8px 12px;font-size:12px;font-weight:650}
+.corbel-pulse-lead h4 {font-size:13px;font-weight:650}
+.corbel-pulse-posts a {display:grid;gap:2px;margin-top:8px;padding-top:8px;border-top:1px solid #30170c45;font-size:13px}
+.corbel-pulse-posts small {font-size:11px;color:#3b1a0d}
+.corbel-pulse-posts a:hover span {text-decoration:underline}
+@media(max-width:900px){
+  .corbel-pulse-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .corbel-pulse-kpi:nth-child(odd){border-left:0}
+  .corbel-pulse-kpi:nth-child(n+3){border-top:1px solid var(--line)}
+  .corbel-pulse-grid{grid-template-columns:1fr}
+}
+@media(max-width:540px){
+  .corbel-pulse-panel {padding:14px}
+  .corbel-pulse-kpi {padding:11px}
+  .corbel-pulse-kpi strong {font-size:20px}
+  .corbel-pulse-kpi h3 {font-size:11px}
+  .corbel-pulse-kpi svg {display:none}
+  .corbel-pulse-bar {grid-template-columns:105px minmax(0,1fr) 57px 14px;gap:6px;padding:8px 0}
+}
+.corbel-pulse-grid:has(> :only-child) {grid-template-columns:1fr}

@@ -1,0 +1,11 @@
+.lab {display:grid; gap:16px}
+.lab small,.lab p {color:var(--secondary);line-height:1.55}
+.lab p {font-size:14px}
+.lab h3 {display:flex;align-items:center;gap:8px;font-size:20px;line-height:1.3;font-weight:650;letter-spacing:-.025em}
+.track,.pair {display:flex;gap:10px}
+.track span {flex:1;height:5px;border-radius:5px}
+.pair button {flex:1;min-width:0;display:grid;justify-items:center;align-content:center;gap:9px;border:1px solid var(--line);background:var(--soft);border-radius:14px;padding:20px 4px;font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.pair button:enabled:hover,.pair button:focus-visible {border-color:var(--accent);background:var(--cb-primary-soft)}
+.pair button:disabled {cursor:default}
+.pair button[data-winner=true] {border-color:var(--green);background:color-mix(in srgb,var(--green) 9%,var(--paper));color:var(--green)}
+.lab > button {justify-content:center}

@@ -1,0 +1,1 @@
+{"crons":[{"path":"/api/radar/collect","schedule":"30 5 * * *"}]}

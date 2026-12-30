@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Inter;
+  src: url(/inter.woff2) format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  /* Neutral editorial tokens — shared by Radar and legacy pages */
+  --soft:         #f6f6f3;
+  --paper:        #ffffff;
+  --line:         #e1e1dc;
+  --ink:          #202224;
+  --secondary:    #5f656b;
+  --accent:       #df5b24;
+  --deep:         #a53c12;
+  --green:        #067459;
+  --red:          #b83c43;
+  --nav-link:     #555d6c;
+  --control-text: #333b49;
+  --control-line: #dde1e7;
+  --surface-2:    #f9fafb;
+  --surface-3:    #f2f3f1;
+  --hover:        #fafbfd;
+
+  /* Legacy aliases */
+  --bg:           var(--soft);
+  --bg-subtle:    var(--surface-3);
+  --bg-card:      var(--paper);
+  --bg-card2:     var(--surface-2);
+  --border:       var(--line);
+  --border-strong:#c8c8c0;
+  --text:         var(--ink);
+  --text-muted:   var(--secondary);
+  --text-faint:   #646a72;
+  --blue:         #3c4757;
+  --blue-bg:      var(--surface-3);
+  --blue-border:  var(--line);
+  --orange:       var(--accent);
+  --orange-bg:    #fdf2eb;
+  --orange-border:#f3d0bc;
+  --shadow-sm:    0 1px 2px rgba(32,34,36,.04);
+  --shadow-md:    0 2px 5px rgba(32,34,36,.06);
+  --shadow-clay:  0 1px 2px rgba(32,34,36,.05);
+}
+
+/* Follow the operating system's light or dark preference. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --soft:         #1b1c1d;
+    --paper:        #242628;
+    --line:         #383b3e;
+    --ink:          #f0f0ec;
+    --secondary:    #a9aeb3;
+    --accent:       #f08a55;
+    --deep:         #f5a57a;
+    --green:        #48c7a0;
+    --red:          #f07b82;
+    --nav-link:     #a9aeb3;
+    --control-text: #e4e7ea;
+    --control-line: #43474c;
+    --surface-2:    #2a2d30;
+    --surface-3:    #212325;
+    --hover:        #2e3134;
+
+    --border-strong:#52565b;
+    --text-faint:   #989fa6;
+    --blue:         #c4cbd6;
+    --blue-bg:      #2d3136;
+    --blue-border:  #43494f;
+    --orange-bg:    #382a22;
+    --orange-border:#634231;
+    --shadow-sm:    0 1px 2px rgba(0,0,0,.25);
+    --shadow-md:    0 2px 6px rgba(0,0,0,.32);
+    --shadow-clay:  0 1px 2px rgba(0,0,0,.30);
+  }
+}
+
+*, *::before, *::after { box-sizing:border-box; margin:0; padding:0 }
+html { scroll-behavior:smooth; scroll-padding-top:90px }
+body {
+  background:var(--soft);
+  color:var(--ink);
+  -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+  font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;
+  transition:background .2s,color .2s;
+}
+.card,.card-lg,.card-clay,.card-blue,.card-orange{
+  background:var(--paper);
+  border:1px solid var(--line);
+  box-shadow:var(--shadow-sm);
+  border-radius:12px;
+}
+.pill{
+  cursor:pointer;border:1px solid var(--control-line);background:var(--paper);
+  color:var(--control-text);border-radius:9px;align-items:center;gap:6px;
+  padding:8px 14px;font-size:13px;font-weight:550;
+  transition:background-color .16s,color .16s,border-color .16s;display:inline-flex;
+}
+.pill:hover{background:var(--hover);border-color:var(--border-strong)}
+.pill-orange,.pill-blue{font-weight:650;background:var(--paper)!important;border-color:var(--accent)!important;color:var(--deep)!important}
+::-webkit-scrollbar { width:4px; height:4px }
+::-webkit-scrollbar-track { background:transparent }
+::-webkit-scrollbar-thumb { background:var(--border-strong); border-radius:4px }
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+@keyframes rise { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+.rise { animation:rise .28s ease both; }
+@keyframes spin { to { transform:rotate(360deg); } }
